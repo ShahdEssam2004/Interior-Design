@@ -1,0 +1,270 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --paragraph-color: rgba(84, 84, 84, 1);
+  --transition: all 0.3s;
+  --social-icon: rgba(49, 49, 49, 1);
+}
+p {
+  color: var(--paragraph-color);
+  line-height: 165%;
+}
+a {
+  text-decoration: none;
+  color: var(--paragraph-color) !important;
+}
+
+/* header */
+.navbar-nav .nav-link {
+  font-weight: 500;
+  font-size: 20px;
+  transition: var(--transition);
+}
+.navbar-nav .nav-link:hover {
+  color: black !important;
+}
+
+/* media Quary */
+@media (max-width: 767.98px) {
+  .navbar-nav {
+    flex-direction: column !important;
+    /* align-items: center; */
+  }
+
+  .navbar-nav .nav-link {
+    padding: 10px 0;
+  }
+
+  .nav-link {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .logo,
+  .btn {
+    order: 0;
+  }
+}
+
+/*End header */
+
+/* home-Page */
+.home .content-1 h1 {
+  font-size: 60px;
+}
+
+.home .content-1 p {
+  color: var(--paragraph-color);
+  line-height: 1.8;
+}
+
+.home .info span {
+  color: var(--paragraph-color);
+}
+
+
+.home .behind-square {
+  width: 30%;
+  height: 40%;
+  top: -8%;
+  left: -3%;
+  z-index: -5;
+}
+
+.home .down-arrow {
+  width: 20%;
+  height: 30%;
+  bottom: 0;
+  right: -8%;
+  z-index: 1;
+  background-color: black;
+}
+/*End home-Page */
+
+/* Services-Page */
+#services .item-text {
+  margin-left: 25px;
+}
+
+#services img {
+  width: 72px;
+  height: 70px;
+  flex-shrink: 0;
+}
+
+#services h2::before {
+  content: "";
+  display: inline-block;
+  width: 80px;
+  height: 3px;
+  background-color: black;
+  margin-right: 15px;
+  vertical-align: middle;
+}
+
+/*End Services-Page */
+
+/* Page3 */
+.page3-img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+.d-flex span {
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 165%;
+  padding-top: 10px;
+}
+
+/*End Page3 */
+
+/* Page4 */
+.design-dream_2 .text p {
+  color: var(--paragraph-color);
+}
+
+.design-dream_2 .text i {
+  position: relative;
+  background-color: black;
+}
+
+.design-dream_2 .text .line::after {
+  position: absolute;
+  content: "";
+  width: 1px;
+  height: 150%;
+  background-color: var(--paragraph-color);
+  bottom: -170%;
+  right: 50%;
+  transform: translateX(-50%);
+}
+
+/*End Page4 */
+
+/* Customer-Page */
+
+.comments-container .change-buttons button {
+  padding: 9px 12px;
+  border: 0;
+}
+
+
+.comments-container {
+  bottom: -20%;
+}
+.comment-info
+{
+  background-color: black;
+}
+.comment-info p
+{
+    color: white !important;
+}
+.comment-info h4
+{
+    color: white !important;
+}
+/* media Quary */
+@media (max-width: 1200px) {
+  .comments-container {
+    bottom: -30%;
+  }
+}
+
+@media (max-width: 992px) {
+  .comments-container {
+    bottom: -110%;
+  }
+}
+
+@media (max-width: 768px) {
+  .comments-container {
+    bottom: -125%;
+  }
+}
+
+@media (max-width: 500px) {
+  .comments-container {
+    bottom: -144%;
+  }
+}
+
+@media (max-width: 450px) {
+  .comments-container {
+    bottom: -160%;
+  }
+}
+
+@media (max-width: 400px) {
+  .comments-container {
+    bottom: -150%;
+  }
+}
+
+.comments-container .comment-info {
+  border-top: 20px white solid;
+  border-left: 20px white solid;
+}
+
+.comment-info span {
+  font-size: 13px;
+}
+/*End Customer-Page */
+
+/* Contact-Page */
+#contact {
+  height: 50vh;
+}
+#contact .text-center {
+  top: 10%;
+  left: 25%;
+}
+/* media Quary */
+@media (max-width: 768px) {
+  #contact button {
+    width: 100% !important;
+  }
+}
+
+/*End Contact-Page */
+
+/* Footer */
+footer i {
+  background-color: var(--social-icon);
+  padding: 5px;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: var(--transition);
+  color: white;
+}
+footer i:hover {
+  transform: scale(1.2, 1.2);
+}
+footer a,
+footer p {
+  color: rgba(209, 209, 209, 1) !important;
+  font-size: 1.1rem !important;
+  margin-top: 20px;
+  display: block;
+  transition: var(--transition);
+}
+footer a:hover {
+  color: var(--paragraph-color) !important;
+}
+/* media Quary */
+/* @media (max-width: 992px) {
+  footer .item {
+    width: 50% !important;
+  }
+}
+@media (max-width: 768px) {
+  footer .item {
+    width: 100% !important;
+  }
+} */
+/*End Services-Page */
